@@ -1,0 +1,31 @@
+# --- Compilados ---
+target/
+*.class
+*.jar
+*.war
+
+# --- Maven ---
+.mvn/
+mvn
+!.mvn/wrapper/maven-wrapper.jar
+
+# --- IDEs ---
+.idea/
+*.iml
+.vscode/
+*.eclipse
+.classpath
+.project
+.settings/
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Variables de entorno ---
+.env
+.env.*
+
+# --- Sistema operativo ---
+.DS_Store
+Thumbs.db
